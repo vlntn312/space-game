@@ -138,7 +138,7 @@ void add_item_to_inventory(string item) {
     bool in;
 
     while (index < inventory.size()) {
-        if (inventory[index] == "key") {
+        if (inventory[index] == item) {
             in = true;
         }
         index++;
