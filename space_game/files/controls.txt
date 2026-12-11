@@ -1,0 +1,7 @@
+W = oben
+A = links
+S = unten
+D = rechts
+E = Interagieren
+R = Inventar öffnen/schließen
+Q = beenden

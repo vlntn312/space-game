@@ -1,0 +1,18 @@
+&
+21
+9
+#
+11,2,planet_1/planet_1,Planet betreten
+8,4,planet_2/planet_2,Planet betreten
+29,5,planet_3/planet_3,Planet betreten
+##########################################
+#                                        #
+#          *                             #
+#                                        #
+#       *                                #
+#                            *           #
+#                                        #
+#                                *       #
+#     *                                  #
+#                                        #
+##########################################
