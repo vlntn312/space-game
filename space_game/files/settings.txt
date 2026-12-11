@@ -1,2 +1,2 @@
-coordinates,true
+coordinates,false
 save_data,true
