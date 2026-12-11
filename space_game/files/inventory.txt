@@ -1,5 +1,1 @@
-boat
-key
-magnifying_glass
-rod
-fish
+
