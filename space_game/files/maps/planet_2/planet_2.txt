@@ -2,7 +2,7 @@
 18
 5
 #
-17,5,space/space,Planet verlassen
+17,5,space/space,leave planet
 ##########################################
 #                                        #
 #                       ## ##            #

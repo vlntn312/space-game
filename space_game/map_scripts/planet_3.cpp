@@ -37,7 +37,7 @@ void planet_3(char input, vector<int>& playerPosition) {
                 if (inventory[index] == "boat") in = true;
                 index++;
             }
-            if (!in and (px == 0 or py == 0) and map[playerPosition[1] + px][playerPosition[0] + py] == '~') msg = "Du brauchst ein Boot!";
+            if (!in and (px == 0 or py == 0) and map[playerPosition[1] + px][playerPosition[0] + py] == '~') msg = "You need a boat!";
         }
     }
     
@@ -51,7 +51,7 @@ void planet_3(char input, vector<int>& playerPosition) {
             index++;
         }
         if (!in) {
-            msg = "[E] Schlüssel aufsammeln";
+            msg = "[E] take key";
             if (input == 'e') {
                 add_item_to_inventory("key");
                 msg = "";
@@ -70,10 +70,10 @@ void planet_3(char input, vector<int>& playerPosition) {
             index++;
         }
         if (in) {
-            msg = "[E] Angeln";
+            msg = "[E] fish";
             if (input == 'e' and ((rand() % 9) + 1) == 1) {
                 add_item_to_inventory("metal");
-                msg = "Du hast ein Stück Metall gefunden!";
+                msg = "You've found a piece of metal!";
             }
         }  
     }

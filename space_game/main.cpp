@@ -30,7 +30,7 @@ int main() {
 
     if (!check_files()) {
         SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 4);
-            cout << "\033[1mDateien wurden nicht gefunden oder sind unvollständig!" << endl << "Bitte überprüfe, ob sich das Spiel im Spielordner befindet!\033[0m" << endl;
+            cout << "\033[1mFiles not found or incomplete!" << endl << "Please check whether the game is in the game folder and all files are in place!\033[0m" << endl;
             cin.get();
             SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 7);
             return 0;  

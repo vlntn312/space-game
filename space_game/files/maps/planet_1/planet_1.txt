@@ -2,8 +2,8 @@
 7
 2
 #
-6,2,space/space,Planet verlassen
-27,6,planet_1/planet_1_house/planet_1_house,Haus betreten
+6,2,space/space,leave planet
+27,6,planet_1/planet_1_house/planet_1_house,enter house
 ##########################################
 #                                        #
 #     &                                  #

@@ -4,7 +4,7 @@
 #include <tuple>
 
 #include "../headers/utils.h"
-#include "../headers/planet_1_house_minigame.h"
+#include "../headers/planet_1_house_safe.h"
 
 
 using namespace std;
@@ -23,7 +23,7 @@ void planet_1_house(char input, vector<int>& playerPosition, string code) {
             if (inventory[index] == "key") in = true;
             index++;
         }
-        if (!in) msg =  "Du brauchst einen Schlüssel!";
+        if (!in) msg =  "You need a key!";
         else ignoredChar = '|';
     }
     
@@ -39,7 +39,7 @@ void planet_1_house(char input, vector<int>& playerPosition, string code) {
             index++;
         }
         if (!in) {
-            msg = "[E] Boot aufsammeln";
+            msg = "[E] take boat";
             if (input == 'e') {
                 add_item_to_inventory("boat");
                 msg = "";
@@ -57,7 +57,7 @@ void planet_1_house(char input, vector<int>& playerPosition, string code) {
             index++;
         }
         if (!in) {
-            msg = "[E] Lupe aufsammeln";
+            msg = "[E] take magnifying glass";
             if (input == 'e') {
                 add_item_to_inventory("magnifying_glass");
                 msg = "";
@@ -71,14 +71,14 @@ void planet_1_house(char input, vector<int>& playerPosition, string code) {
         while (index < inventory.size()) {
             if (inventory[index] == "rod") {
                 in = true;
-                msg = "Tresor geöffnet";
+                msg = "safe opened";
             }
             index++;
         }
         if (!in) {
-            msg = "[E] Code eingeben";
+            msg = "[E] enter code";
             if (input == 'e') {
-                if(open_code_field(code)) msg = "Du hast eine Angel bekommen!";
+                if(open_code_field(code)) msg = "You received a fishing rod!";
             }
         }  
     }

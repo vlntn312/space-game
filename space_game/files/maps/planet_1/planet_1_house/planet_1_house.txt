@@ -2,7 +2,7 @@
 1
 5
 #,/,\,|,_
-1,5,planet_1/planet_1,Haus verlassen
+1,5,planet_1/planet_1,leave house
 ##########################################
 #             #    () #    Q      # |_|  #
 #             #       #           #      #

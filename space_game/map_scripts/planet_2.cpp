@@ -27,7 +27,7 @@ void planet_2(char input, vector<int>& playerPosition, string code) {
             index++;
         }
         if (in) {
-            draw(currentMap, '@', playerPosition, "[E] Notiz lesen");
+            draw(currentMap, '@', playerPosition, "[E] read note");
             if (input == 'e') {
                     clear();
 
@@ -40,9 +40,9 @@ void planet_2(char input, vector<int>& playerPosition, string code) {
                         cout << note[line] + "\n";
                         line++;
                     }
-                    cout << "\n\n[ENTER] zurück" << endl;
+                    cout << "\n\n[ENTER] back" << endl;
             }
-        } else draw(currentMap, '@', playerPosition, "Du brauchst eine Lupe um die Notiz zu lesen!");
+        } else draw(currentMap, '@', playerPosition, "You need a magnifying glass to read the note!");
     }
     return;
 }

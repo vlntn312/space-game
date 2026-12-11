@@ -12,12 +12,12 @@ using namespace std;
 void show_menu() {
     system("cls");
     cout << "#################################\n";
-    cout << "  Willkommen bei Space Explorer\n";
+    cout << "    Welcome to Space Explorer\n";
     cout << "#################################\n\n\n";
-    cout << "[1] Spiel starten\n"
-         << "[2] Steuerung\n"
-         << "[3] Credits\n"
-         << "[4] Beenden\n";
+    cout << "[1] start game\n"
+         << "[2] controls\n"
+         << "[3] credits\n"
+         << "[4] exit\n";
     return;
 }
 
@@ -41,7 +41,7 @@ void open_file(string fileName) {
         index++;
     }
 
-    cout << "\n[Q] zurück\n";
+    cout << "\n[Q] back\n";
 
     while (show) {
         char input = _getch();

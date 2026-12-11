@@ -1,7 +1,6 @@
-W = oben
-A = links
-S = unten
-D = rechts
-E = Interagieren
-R = Inventar öffnen/schließen
-Q = beenden
+W = up
+A = left
+S = down
+D = right
+E = interact
+Q = exit game
