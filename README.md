@@ -1,4 +1,4 @@
-### DO NOT MOVE THE .EXE FILE! ###
+### DO NOT MOVE ANY FILES! ###
 
 
 all .cpp and .h files can be deleted!
