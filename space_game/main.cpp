@@ -48,7 +48,7 @@ int main() {
     }
 
     string currentMap = "space/space";
-    string code = to_string((rand() % 9999) + 1000);
+    string code = to_string((rand() % 9000) + 1000);
 
     vector<string> data;
     vector<array<string, 4>> entries;
